@@ -42,7 +42,7 @@ Add an `enum` prompt
 1. The interface should have `name` and `fileExtension` members that are `string` and an `Array` of values type respectively.
 1. Modify the argument to the `helloWorld` function to specify the type for the `_options` argument.
 
-## 
+## Modify the tree.create method
 1. Read the prompt value from the `_options` and interpolate the values in the file name and content arguments to `tree.create()`
 
 ```ts
