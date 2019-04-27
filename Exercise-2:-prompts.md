@@ -1,6 +1,6 @@
 ## Create prompt in collection.json
 
-1. Open the collection.json file.
+1. Open the schema.json file.
 2. Add a new `properties` top-level property.
 3. Within that, define a `name` property.
 4. Set the `type` property value to `string`.
@@ -34,6 +34,17 @@ Add an `enum` prompt
     }
   }
 }
+```
+
+## Connect the Schematic Schema
+
+In order utilize prompts, you need tell the CLI which schema to use.
+
+1. Open the src/collection.json file and under the `factory` entries add a `schema` property that points the the schema files you just edited. 
+
+```json
+"factory": "./schematic-starter/index#schematicStarter",
+"schema": "./schematic-starter/schema.json"
 ```
 
 ## Define an Interface
