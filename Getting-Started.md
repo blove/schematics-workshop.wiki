@@ -6,14 +6,14 @@ First, clone the repository:
 
 Then, install the project's dependencies:
 
-```
+```bash
 cd schematics-workshop
 npm install
 ```
 
 or
 
-```
+```bash
 cd schematics-workshop
 yarn
 ```
@@ -22,8 +22,12 @@ yarn
 
 We'll be using the schematics CLI to create a blank project and execute a schematic. This is different than the Angular CLI. Install via npm or yarn:
 
-```npm install -g @angular-devkit/schematics-cli```
+```bash
+npm install -g @angular-devkit/schematics-cli
+```
 
 or
 
-```yarn add -g @angular-devkit/schematics-cli```
+```bash
+yarn add -g @angular-devkit/schematics-cli
+```
