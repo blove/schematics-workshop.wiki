@@ -16,3 +16,15 @@ export function schematicStarter(_options: any): Rule {
 }
 ```
 
+## Build the project
+
+```bash
+npm build
+```
+
+## Execute the hello-world schematic using the CLI
+
+```bash
+schematics .:hello-world --dry-run=false
+```
+
