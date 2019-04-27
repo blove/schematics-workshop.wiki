@@ -14,7 +14,7 @@ const source = url('./files')
 return apply(source, rules)(context)
 ```
 
-3. Execute with the Sandbox
+## Execute with the Sandbox
 
 ```bash
 npm run test
