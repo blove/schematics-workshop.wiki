@@ -6,8 +6,10 @@ First, clone the repository:
 
 Then, install the project's dependencies:
 
-```cd schematics-workshop
-npm install```
+```
+cd schematics-workshop
+npm install
+```
 
 
 ```cd schematics-workshop
