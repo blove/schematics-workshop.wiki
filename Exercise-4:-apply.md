@@ -20,4 +20,9 @@ return apply(_url, [])(context)
 npm run test
 ```
 
-You should have an `index.html` in the root of the `sandbox` folder.
+You should have an `index.html` in the root of the `sandbox` folder. The version controlled sandbox allows you to visually see the changes the schematic makes and use your version control system to quickly see the changes
+
+### Bonus
+
+1. Try adding a nested folder and files in the `src/schematics-starter/files` folder.
+1. Use your version control system to see what files have changed. In the VSCode menu `View > SCM`
