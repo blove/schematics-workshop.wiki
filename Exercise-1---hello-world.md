@@ -10,7 +10,7 @@ schematics blank --name=hello-world
 ## Create hello-world file
 
 - `cd hello-world` and open the project
-- open index
+- open the index.ts files
 - use the `tree.create()` method to create a new `hello-world.html` file with the contents “Hello World!”.
 
 ```ts
