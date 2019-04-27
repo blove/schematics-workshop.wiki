@@ -35,6 +35,26 @@ In the index.ts file modify `tree.create()` to include the name:
 tree.create('hello-world.html', `<p>Hi, ${_options.name}!`)
 ```
 
+## Add an `enum` prompt
+
+```json
+{
+  "fileExtension": {
+      "enum": ["ts", "html", "css", "spec.ts"],
+      "description": "The file extension type",
+      "default": "ts",
+      "x-prompt": "Select a file type extension"
+  },
+}
+```
+
+1. Modify the `HelloWorldOptions` interface for the new prompt key - `fileExtension` with the key and `Array` value;
+2. Read the prompt value from the `_options` and interpolate the value in the file name argument to `tree.create()`
+
+```ts
+tree.create(`${_options.name}.${options.fileExtension}`, `<p>Hi, ${_options.name}!`)
+```
+
 ## Build the project
 
 ```bash
