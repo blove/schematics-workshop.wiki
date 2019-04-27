@@ -1,3 +1,11 @@
+## Checkout branch
+
+Checkout the `move` branch:
+
+```bash
+git checkout move
+```
+
 ## Add a prompt for the component name
 
 1. In the src/schematic-starter/schema.json file add a prompt for `name`
