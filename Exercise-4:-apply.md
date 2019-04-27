@@ -13,3 +13,11 @@ const _url = url('./files')
 ```ts
 return apply(_url, [])(context)
 ```
+
+3. Execute with the Sandbox
+
+```bash
+npm run test
+```
+
+You should have an `index.html` in the root of the `sandbox` folder.
