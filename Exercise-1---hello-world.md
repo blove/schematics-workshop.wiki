@@ -9,14 +9,14 @@ schematics blank --name=hello-world
 
 ## Create hello-world file
 
-Open index.ts and use the Tree.create() method to create a new hello-world.html file with the contents “Hello World!”.
+- `cd hello-world` and open the project
+- open index
+- use the `tree.create()` method to create a new `hello-world.html` file with the contents “Hello World!”.
 
-```bash
-cd hello-world
-```
-
-``bash
-cd src/schematic-starter/index.ts
+```ts
+return (tree: Tree, _context: SchematicContext) => {
+  return tree.create('foo.html', '<h1>hello</h1>');
+};
 ```
 
 ## Build the project
