@@ -25,9 +25,3 @@ We'll be using the schematics CLI to create a blank project and execute a schema
 ```bash
 npm install -g @angular-devkit/schematics-cli
 ```
-
-or
-
-```bash
-yarn add -g @angular-devkit/schematics-cli
-```
