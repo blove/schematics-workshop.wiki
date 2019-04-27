@@ -9,15 +9,15 @@
 
 Here is an example of a string prompt:
 
-```typescript
+```json
 {
   "properties": {
-   "name": {
-     "type": "string",
-     "description": "The name of the person to 👋 to.",
-     "x-prompt": "What is the name of the person you want to say hi to?"
-   }
- }
+    "name": {
+      "type": "string",
+      "description": "The name of the person to 👋 to.",
+      "x-prompt": "What is the name of the person you want to say hi to?"
+    }
+  }
 }
 ```
 
