@@ -11,7 +11,7 @@ const _url = url('./files')
 2. use the `apply()` function to apply rules (empty for now) and invoke it with the `context`
 
 ```ts
-return apply(_url, [])(context)
+return apply(_url, rules)(context)
 ```
 
 3. Execute with the Sandbox
