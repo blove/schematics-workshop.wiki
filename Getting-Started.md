@@ -2,7 +2,7 @@
 
 First, clone the repository:
 
-```git clone https://github.com/blove/schematics-workshop```
+```https://github.com/blove/schematics-workshop.wiki.git```
 
 Then, install the project's dependencies:
 
