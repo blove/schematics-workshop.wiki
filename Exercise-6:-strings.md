@@ -55,13 +55,13 @@ return apply(url('./files'), [
 
 ## String interpolation
 
-1. In the src/schematic-starter/files/__name@dasherize__.component.html file, interpolate the `browserType` value.
+1. In the `src/schematic-starter/files/__name@dasherize__.component.html` file, interpolate the `browserType` value.
 
 ```ts
 <img width="300" alt="browser type" src="<%= browserType %>">
 ```
 
-2. In the src/schematic-starter/files/__name@dasherize__.component.ts file, interpolate the `selector`, `name` and `style` properties using the `dasherize` `classify` methods where appropriate.
+2. In the `src/schematic-starter/files/__name@dasherize__.component.ts` file, interpolate the `selector`, `name` and `style` properties using the `dasherize` `classify` methods where appropriate.
 
 ```ts
 selector: '<%= selector %>',
