@@ -19,7 +19,9 @@ cd hello-world
 
 ```bash
 npm build
-# or
+```
+or
+```bash
 yarn build
 ```
 
