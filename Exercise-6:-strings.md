@@ -1,4 +1,10 @@
-`git checkout strings`
+## Checkout branch
+
+Checkout the `strings` branch:
+
+```bash
+git checkout strings
+```
 
 ## Add a prompt for the browserType
 
