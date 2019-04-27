@@ -1,3 +1,11 @@
+## Checkout branch
+
+Checkout the `apply` branch:
+
+```bash
+git checkout apply
+```
+
 ## Apply the files
 
 This exercise is similar to create files with the `tree.create()` command, only here we're reading from a directory and optionally applying `Rules` against the template.
