@@ -1,6 +1,6 @@
 ## Use SchematicContext.logger
 
-1. Define a new constant variable named `logger` that is a reference to the SchematicContext.logger instance.
+1. Define a new constant variable named `logger` that is a reference to the `SchematicContext.logger` instance.
 2. Use the logger.debug() method
 2. Use the logger.info() method
 2. Use the logger.warn() method
