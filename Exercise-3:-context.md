@@ -1,4 +1,4 @@
-## Use the SchematicContext.logger
+## Use SchematicContext.logger
 
 1. Define a new constant variable named `logger` that is a reference to the SchematicContext.logger instance.
 2. Use the logger.debug() method
