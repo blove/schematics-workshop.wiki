@@ -34,7 +34,6 @@ const rules: Rule[] = [template({ ...strings, ..._options })];
 ```ts
 const rules: Rule[] = [template({ ...strings, ..._options }), move('src/app/components')];
 ```
- 
 
 ## Add the files to the files directory
 
@@ -46,4 +45,11 @@ __name@dasherize__.component.css
 __name@dasherize__.component.html
 ```
 
+## Execute with the Sandbox
+
+```bash
+npm run test
+```
+
+You should have 3 files added to the sandbox with the filename you provided to the CLI prompt in sandbox/src/app/components.
 
