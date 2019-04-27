@@ -54,10 +54,6 @@ tree.create(`${_options.name}.${options.fileExtension}`, `<p>Hi, ${_options.name
 ```bash
 npm build
 ```
-or
-```bash
-yarn build
-```
 
 ## Execute the hello-world schematic using the CLI
 
