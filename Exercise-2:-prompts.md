@@ -27,24 +27,18 @@ Here is an example of a string prompt:
 2. The interface should have a single `name` member that is a `string` type.
 3. Modify the argument to the `helloWorld` function to specify the type for the `_options` argument.
 
-## Include the name in the file
-
-In the index.ts file modify `tree.create()` to include the name:
-
-```typescript
-tree.create('hello-world.html', `<p>Hi, ${_options.name}!`)
-```
-
 ## Add an `enum` prompt
 
 ```json
 {
-  "fileExtension": {
+  "properties": {
+    "fileExtension": {
       "enum": ["ts", "html", "css", "spec.ts"],
       "description": "The file extension type",
       "default": "ts",
       "x-prompt": "Select a file type extension"
-  },
+    }
+  }
 }
 ```
 
