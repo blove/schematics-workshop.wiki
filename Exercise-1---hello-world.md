@@ -19,6 +19,8 @@ cd hello-world
 
 ```bash
 npm build
+# or
+yarn build
 ```
 
 ## Execute the hello-world schematic using the CLI
