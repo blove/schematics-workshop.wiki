@@ -69,3 +69,9 @@ styleUrls: ['./<%= dasherize(name) %>.component.<%= style %>']
 ```ts
 export class <%= classify(name) %>Component implements OnInit {
 ```
+
+## Execute with the Sandbox
+
+```bash
+npm run test
+```
