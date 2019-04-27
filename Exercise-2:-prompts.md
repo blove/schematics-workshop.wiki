@@ -21,13 +21,7 @@ Here is an example of a string prompt:
 }
 ```
 
-## Define an Interface
-
-1. Open the index.ts file and define a new `HelloWorldOptions` interface.
-2. The interface should have a single `name` member that is a `string` type.
-3. Modify the argument to the `helloWorld` function to specify the type for the `_options` argument.
-
-## Add an `enum` prompt
+Add an `enum` prompt
 
 ```json
 {
@@ -42,8 +36,14 @@ Here is an example of a string prompt:
 }
 ```
 
-1. Modify the `HelloWorldOptions` interface for the new prompt key - `fileExtension` with the key and `Array` value;
-2. Read the prompt value from the `_options` and interpolate the value in the file name argument to `tree.create()`
+## Define an Interface
+
+1. Open the index.ts file and define a new `HelloWorldOptions` interface.
+1. The interface should have `name` and `fileExtension` members that are `string` and an `Array` of values type respectively.
+1. Modify the argument to the `helloWorld` function to specify the type for the `_options` argument.
+
+## 
+1. Read the prompt value from the `_options` and interpolate the values in the file name and content arguments to `tree.create()`
 
 ```ts
 tree.create(`${_options.name}.${options.fileExtension}`, `<p>Hi, ${_options.name}!`)
