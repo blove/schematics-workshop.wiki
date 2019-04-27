@@ -15,6 +15,10 @@ Open index.ts and use the Tree.create() method to create a new hello-world.html 
 cd hello-world
 ```
 
+``bash
+cd src/schematic-starter/index.ts
+```
+
 ## Build the project
 
 ```bash
