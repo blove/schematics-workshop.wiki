@@ -10,6 +10,7 @@ Then, install the project's dependencies:
 
 ```bash
 cd schematics-workshop
+
 npm install
 ```
 
