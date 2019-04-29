@@ -11,7 +11,7 @@ For example:
 ```typescript
 export function schematicStarter(_options: any): Rule {
   return (tree: Tree, context: SchematicContext) => {
-    context.debug('This is a debug message');
+    context.logger.debug('This is a debug message');
   };
 }
 ```
@@ -28,3 +28,4 @@ npm build
 schematics .:hello-world --dry-run=false
 ```
 
+You should see the `info`, `warn`, and `error` messages print out. 
