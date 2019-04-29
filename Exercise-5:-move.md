@@ -8,7 +8,9 @@ git checkout move
 
 ## Add a prompt for the component name
 
-1. In the src/schematic-starter/schema.json file add a prompt for `name`
+In the src/schematic-starter/schema.json file:
+
+1. Add a prompt for `name`
 
 ```json
 "properties": {
@@ -23,7 +25,9 @@ git checkout move
 
 ## Wire up the schema to the schematics CLI
 
-1. In the src/collection.json file, add the `schema` property to each `schematics` entry under the `factory` property.
+In the src/collection.json file:
+
+1. Add the `schema` property to each `schematics` entry under the `factory` property.
 
 ```json
 "factory": "./schematic-starter/index#schematicStarter",
@@ -32,7 +36,9 @@ git checkout move
 
 ## Add the template method for interpolation
 
-1. In src/schematic-starter/index.ts, use the `template()` function and provide the `strings` and `_options` members
+In src/schematic-starter/index.ts file:
+
+1. Use the `template()` function and provide the `strings` and `_options` members
 
 ```ts
 const rules: Rule[] = [template({ ...strings, ..._options })];
@@ -43,9 +49,12 @@ const rules: Rule[] = [template({ ...strings, ..._options })];
 const rules: Rule[] = [template({ ...strings, ..._options }), move('src/app/components')];
 ```
 
-## Add the files to the files directory
+## Add files to the files directory
 
-1. src/schematic-starter/files directory, add the following files
+In the src/schematic-starter/files directory:
+
+1. Remove the index.html file
+1. Add the following files
 
 ```
 __name@dasherize__.component.ts
