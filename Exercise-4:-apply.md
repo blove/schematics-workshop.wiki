@@ -10,6 +10,8 @@ git checkout apply
 
 ## Apply the files
 
+Open the src/schematic-starter/index.ts file.
+
 This exercise is similar to creating files with the `tree.create()` command, only here we're reading from a directory and optionally applying `Rules` against the template.
 
 1. Use the `url()` function to retrieve the source from the `'./files'` directory.
