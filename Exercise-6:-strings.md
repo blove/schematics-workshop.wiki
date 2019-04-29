@@ -47,7 +47,7 @@ Use the helper method provided to turn the prompt selection into a base64 string
 _options.browserType = getBase64Image(_options.browserType);
 ```
 
-## Apply template and move rules to the source files
+## Apply the template and move rules to the source files
 
 ```ts
 return apply(url('./files'), [
