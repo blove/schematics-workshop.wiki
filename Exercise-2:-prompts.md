@@ -1,6 +1,6 @@
 ## Create a prompt in collection.json
 
-1. Open the schema.json file.
+1. Open the schema.json file at src/hello-world/schema.json.
 2. Add a new `properties` top-level property.
 3. Within that, define a `name` property.
 4. Set the `type` property value to `string`.
@@ -40,24 +40,24 @@ Next, add an `enum` prompt such as the one below
 
 In order utilize prompts, you need tell the CLI which schema to use.
 
-1. Open the src/collection.json file and under the `factory` entries add a `schema` property that points the the schema files you just edited. 
+1. Open the src/collection.json file and under `factory` add a `schema` property that points the the schema file you just edited. 
 
 ```json
-"factory": "./schematic-starter/index#schematicStarter",
-"schema": "./schematic-starter/schema.json"
+"factory": "./hello-world/index#helloWorld",
+"schema": "./hello-world/schema.json"
 ```
 
 ## Define an Interface
 
-1. Open the index.ts file and define a new `HelloWorldOptions` interface.
-1. The interface should have `name` and `fileExtension` members that are `string` and an `Array` of values type respectively.
-1. Modify the argument to the `helloWorld` function to specify the type for the `_options` argument.
+1. Open the src/hello-world/index.ts file and define a new `HelloWorldOptions` interface.
+1. The interface should have `name` and `fileExtension` members that are both of type `string`.
+1. Modify the `helloWorld` function to replace the `any` type for the `_options` argument with the new `HelloWorldOptions interface.
 
 ## Modify the tree.create method
 1. Read the prompt value from the `_options` and interpolate the values in the file name and content arguments to `tree.create()`
 
 ```ts
-tree.create(`${_options.name}.${options.fileExtension}`, `<p>Hi, ${_options.name}!`)
+return tree.create(`${_options.name}.${_options.fileExtension}`, `<p>Hi, ${_options.name}!<p>`)
 ```
 
 ## Build the project
@@ -71,3 +71,5 @@ npm build
 ```bash
 schematics .:hello-world --dry-run=false
 ```
+
+You should see a file add to the root directory with the `name` and `fileExtension` type you entered.
