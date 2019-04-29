@@ -30,3 +30,5 @@ npm run build
 ```bash
 schematics .:hello-world --dry-run=false
 ```
+
+You should have a file names foo.html in the root directory with the contents `<h1>hello</h1>`
