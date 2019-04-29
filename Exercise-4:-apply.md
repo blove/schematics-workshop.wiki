@@ -1,4 +1,4 @@
-The remaining exercises will happen in this repo, schematics-workshop. Switch back to this repository and check the appropriate branch for each exercise. 
+The remaining exercises will happen in this repo, schematics-workshop. Switch back to this repository and check out the appropriate branch for each exercise. 
 
 ## Checkout branch
 
