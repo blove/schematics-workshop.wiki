@@ -1,3 +1,5 @@
+The remaining exercises will happen in this repo, schematics-workshop. Switch back to this repository and check the appropriate branch for each exercise. 
+
 ## Checkout branch
 
 Checkout the `apply` branch:
