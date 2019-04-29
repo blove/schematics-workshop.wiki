@@ -12,6 +12,12 @@ Then, install the project's dependencies:
 cd schematics-workshop
 
 npm install
+
+npm run link:schematic
+
+cd sandbox 
+
+npm install
 ```
 
 ## Schematics CLI
