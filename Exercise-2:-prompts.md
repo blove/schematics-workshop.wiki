@@ -1,4 +1,4 @@
-## Create prompt in collection.json
+## Create a prompt in collection.json
 
 1. Open the schema.json file.
 2. Add a new `properties` top-level property.
@@ -21,7 +21,7 @@ Here is an example of a string prompt:
 }
 ```
 
-Add an `enum` prompt
+Next, add an `enum` prompt such as the one below
 
 ```json
 {
