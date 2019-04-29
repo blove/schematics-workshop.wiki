@@ -13,16 +13,9 @@ cd schematics-workshop
 npm install
 ```
 
-or
-
-```bash
-cd schematics-workshop
-yarn
-```
-
 ## Schematics CLI
 
-We'll be using the schematics CLI to create a blank project and execute a schematic. This is different than the Angular CLI. Install via npm or yarn:
+We'll be using the schematics CLI to create a blank project and execute a schematic. This is different than the Angular CLI. Install via npm:
 
 ```bash
 npm install -g @angular-devkit/schematics-cli
