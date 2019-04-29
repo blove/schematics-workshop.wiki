@@ -21,7 +21,7 @@ In the src/schematic-starter/schema.json file
 }
 ```
 
-## Add a check for a missing `name` property
+## Add check for a missing `name` property
 
 In the src/schematic-starter/index.ts file
 
