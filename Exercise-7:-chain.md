@@ -33,3 +33,21 @@ const templateSource = apply(url("./files"), [
 
 return mergeWith(templateSource);
 ```
+
+## Execute with the Sandbox
+
+```bash
+npm run test
+```
+
+You should have the three component files added to the sandbox at sandbox/src/app/components.
+
+### Bonus - Run the sandbox 
+
+1. Open the sandbox/src/app/app.module.ts file and add the new component to the module declarations. 
+1. Open the sandbox/src/app/app.component.html file and replace the HTML with the new component selector.
+
+If you choose the default name prompt you would use `NgConfComponent` and `<app-ng-conf></app-ng-conf>` for the above steps.
+
+3. `cd sandbox`
+4. `npm start`
