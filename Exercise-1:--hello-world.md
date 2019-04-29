@@ -22,7 +22,7 @@ return (tree: Tree, _context: SchematicContext) => {
 ## Build the project
 
 ```bash
-npm build
+npm run build
 ```
 
 ## Execute the hello-world schematic using the CLI
