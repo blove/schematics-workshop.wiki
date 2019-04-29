@@ -8,6 +8,10 @@ git checkout strings
 
 ## Add a prompt for the browserType
 
+In the src/schematic-starter/schema.json file
+
+1. Add a prompt for `browserType`
+
 ```json
 "browserType": {
   "enum": ["netscape", "internetExplorer"],
@@ -19,7 +23,9 @@ git checkout strings
 
 ## Add a check for a missing `name` property
 
-1. in the src/schematic-starter/index.ts file, add a `name` guard and throw a `SchematicsException` if not found.
+In the src/schematic-starter/index.ts file
+
+1. Add a `name` guard and throw a `SchematicsException` if not found.
 
 ```ts
 if (!_options.name) {
@@ -55,13 +61,17 @@ return apply(url('./files'), [
 
 ## String interpolation
 
-1. In the `src/schematic-starter/files/__name@dasherize__.component.html` file, interpolate the `browserType` value.
+In the `src/schematic-starter/files/__name@dasherize__.component.html` file
+
+1. Interpolate the `browserType` value.
 
 ```ts
 <img width="300" alt="browser type" src="<%= browserType %>">
 ```
 
-2. In the `src/schematic-starter/files/__name@dasherize__.component.ts` file, interpolate the `selector`, `name` and `style` properties using the `dasherize` `classify` methods where appropriate.
+In the `src/schematic-starter/files/__name@dasherize__.component.ts` file
+
+2. Interpolate the `selector`, `name` and `style` properties using the `dasherize` `classify` methods where appropriate.
 
 ```ts
 selector: '<%= selector %>',
