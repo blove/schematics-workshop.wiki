@@ -63,7 +63,7 @@ return tree.create(`${_options.name}.${_options.fileExtension}`, `<p>Hi, ${_opti
 ## Build the project
 
 ```bash
-npm build
+npm run build
 ```
 
 ## Execute the hello-world schematic using the CLI
