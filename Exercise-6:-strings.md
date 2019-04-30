@@ -3,7 +3,9 @@
 Checkout the `strings` branch:
 
 ```bash
-git checkout strings
+npm run clean
+
+git checkout -f strings
 ```
 
 ## Add a prompt for the browserType
