@@ -89,7 +89,7 @@ export class <%= classify(name) %>Component implements OnInit {
 ## Execute with the Sandbox
 
 ```bash
-npm run test
+npm test
 ```
 
 You should have three new files added at sandbox/src/app/components/ with the `browserType`, `selector`, `name` and `style` properties correctly formatted.
