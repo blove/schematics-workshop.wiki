@@ -3,7 +3,9 @@
 Checkout the `chain` branch:
 
 ```bash
-git checkout chain
+npm run clean
+
+git checkout -f chain
 ```
 
 ## Chain multiple rules into a single rule.
