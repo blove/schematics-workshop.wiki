@@ -18,7 +18,7 @@ schematics blank --name=hello-world
 
 ```ts
 return (tree: Tree, _context: SchematicContext) => {
-  return tree.create('foo.html', '<h1>hello</h1>');
+  return tree.create('foo.html', '<h1>Hello World!</h1>');
 };
 ```
 
