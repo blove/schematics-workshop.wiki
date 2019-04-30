@@ -14,6 +14,7 @@ export function schematicStarter(_options: any): Rule {
 	const logger = _context.logger;
     
 	logger.debug('This is a debug message');
+
 	return tree;
   };
 }
