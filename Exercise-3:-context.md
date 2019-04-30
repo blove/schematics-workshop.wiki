@@ -10,8 +10,11 @@ For example:
 
 ```typescript
 export function schematicStarter(_options: any): Rule {
-  return (tree: Tree, context: SchematicContext) => {
-    context.logger.debug('This is a debug message');
+  return (tree: Tree, _context: SchematicContext) => {
+	const logger = _context.logger;
+    
+	logger.debug('This is a debug message');
+	return tree;
   };
 }
 ```
