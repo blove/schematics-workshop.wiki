@@ -1,8 +1,8 @@
 ## Create a prompt in collection.json
 
-1. Open the src/hello-world/schema.json file.
+1. Create a schema.json file at src/hello-world/schema.json.
 2. Add a new `properties` top-level property.
-3. Within that, define a `name` property.
+3. Within that object, define a `name` property.
 4. Set the `type` property value to `string`.
 5. Provide a `description` property and value.
 6. Provide the prompt text via the `x-prompt` property.
