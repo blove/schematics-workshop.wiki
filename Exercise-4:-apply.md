@@ -32,7 +32,9 @@ return apply(source, rules)(context)
 npm run test
 ```
 
-You should have an `index.html` in the root of the `sandbox` folder. The version controlled sandbox allows you to visually see the changes the schematic makes and use your version control system to quickly see the changes
+You should have an `index.html` in the root of the `sandbox` folder. This file was read from the src/schematic-starter/files directory by the schematic executed in the sandbox.
+
+Since the sandbox is version controlled, you can visually see the changes the schematic makes using your editor or git diff tool of choice.
 
 ### Bonus
 
