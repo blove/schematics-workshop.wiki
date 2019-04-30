@@ -18,6 +18,8 @@ npm run link:schematic
 cd sandbox 
 
 npm install
+
+cd ..
 ```
 
 ## Schematics CLI
