@@ -67,7 +67,7 @@ __name@dasherize__.component.html
 ## Execute with the Sandbox
 
 ```bash
-npm run test
+npm test
 ```
 
 You should have 3 files added to the sandbox with the filename you provided to the CLI prompt in sandbox/src/app/components.
