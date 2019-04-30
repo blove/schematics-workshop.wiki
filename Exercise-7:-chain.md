@@ -37,7 +37,7 @@ return mergeWith(templateSource);
 ## Execute with the Sandbox
 
 ```bash
-npm run test
+npm test
 ```
 
 You should have the three component files added to the sandbox at sandbox/src/app/components.
