@@ -1,7 +1,10 @@
 ## Create a new schematics project using the CLI
+
 The Schematics CLI uses the following command pattern for executing schematics: 
 
 `schematics <directory>:<schematic> [options]`
+
+1. run the following command outside of the schematics-workshop repo you cloned earlier. This will generate a new schematic project.
 
 ```bash
 schematics blank --name=hello-world
@@ -9,9 +12,9 @@ schematics blank --name=hello-world
 
 ## Create hello-world file
 
-- `cd hello-world` and open the project
-- open the src/hello-world/index.ts file
-- use the `tree.create()` method to create a new `hello-world.html` file with the contents “Hello World!”.
+1. `cd hello-world` and open the project
+2. open the src/hello-world/index.ts file
+3. use the `tree.create()` method to create a new `hello-world.html` file with the contents “Hello World!”.
 
 ```ts
 return (tree: Tree, _context: SchematicContext) => {
