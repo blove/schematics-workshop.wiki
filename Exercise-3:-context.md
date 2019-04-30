@@ -19,7 +19,7 @@ export function schematicStarter(_options: any): Rule {
 ## Build the project
 
 ```bash
-npm build
+npm run build
 ```
 
 ## Execute the hello-world schematic using the CLI
