@@ -51,7 +51,7 @@ In order utilize prompts, you need tell the CLI which schema to use.
 
 1. Open the src/hello-world/index.ts file and define a new `HelloWorldOptions` interface.
 1. The interface should have `name` and `fileExtension` members that are both of type `string`.
-1. Modify the `helloWorld` function to replace the `any` type for the `_options` argument with the new `HelloWorldOptions interface.
+1. Modify the `helloWorld` function to replace the `any` type for the `_options` argument with the new `HelloWorldOptions` interface.
 
 ## Modify the tree.create method
 1. Read the prompt value from the `_options` and interpolate the values in the file name and content arguments to `tree.create()`
