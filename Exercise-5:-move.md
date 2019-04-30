@@ -3,7 +3,9 @@
 Checkout the `move` branch:
 
 ```bash
-git checkout move
+npm run clean
+
+git checkout -f move
 ```
 
 ## Add a prompt for the component name
