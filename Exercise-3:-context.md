@@ -33,3 +33,12 @@ schematics .:hello-world --dry-run=false
 ```
 
 You should see the `info`, `warn`, and `error` messages print out. 
+
+### Bonus
+
+- Execute the `schematics` command by itself for a list of additional options
+- Did the `debug` logger not print out? Run the schematic with with the verbose flag
+
+```bash
+schematics .:hello-world --dry-run=false --verbose
+```
