@@ -1,6 +1,6 @@
 ## Create a prompt in collection.json
 
-1. Open the schema.json file at src/hello-world/schema.json.
+1. Open the src/hello-world/schema.json file.
 2. Add a new `properties` top-level property.
 3. Within that, define a `name` property.
 4. Set the `type` property value to `string`.
