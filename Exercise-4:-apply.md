@@ -5,7 +5,9 @@ The remaining exercises will happen in this repo, schematics-workshop. Switch ba
 Checkout the `apply` branch:
 
 ```bash
-git checkout apply
+npm run clean
+
+git checkout -f apply
 ```
 
 ## Apply the files
@@ -29,7 +31,7 @@ return apply(source, rules)(context)
 ## Execute with the Sandbox
 
 ```bash
-npm run test
+npm test
 ```
 
 You should have an `index.html` in the root of the `sandbox` folder. This file was read from the src/schematic-starter/files directory by the schematic executed in the sandbox.
