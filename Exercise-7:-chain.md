@@ -44,6 +44,17 @@ npm test
 
 You should have the three component files added to the sandbox at sandbox/src/app/components.
 
+## Extend another schematic
+
+In the chain method add another input to execute an external schematic
+
+```ts
+return chain([addFiles(_options), externalSchematic('@schuchard/prettier', 'add', {})])(
+  tree,
+  _context
+);
+```
+
 ### Bonus - Run the sandbox 
 
 1. Open the sandbox/src/app/app.module.ts file and add the new component to the module declarations. 
