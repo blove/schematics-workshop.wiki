@@ -36,6 +36,13 @@ In the src/collection.json file:
 "schema": "./schematic-starter/schema.json"
 ```
 
+## Add options interface
+
+In src/schematic-starter/index.ts file:
+
+1. Create an interface called `AddFilesInterface` with a `name: string` entry.
+1. Replace the `any` type for the `_options` function argument in the `schematicStarter` method.
+
 ## Add the template method for interpolation
 
 In src/schematic-starter/index.ts file:
