@@ -46,7 +46,9 @@ You should have the three component files added to the sandbox at sandbox/src/ap
 
 ## Extend another schematic
 
-In the chain method add another input to execute an external schematic
+In the chain method add another input to execute an external schematic:
+
+example: `externalSchematic('@schuchard/prettier', 'add', {})`
 
 ```ts
 return chain([addFiles(_options), externalSchematic('@schuchard/prettier', 'add', {})])(
@@ -54,6 +56,12 @@ return chain([addFiles(_options), externalSchematic('@schuchard/prettier', 'add'
   _context
 );
 ```
+## Execute with the Sandbox
+
+```bash
+npm test
+```
+You should have added the files and setup Prettier.
 
 ### Bonus - Run the sandbox 
 
